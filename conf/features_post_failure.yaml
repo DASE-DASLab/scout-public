@@ -1,0 +1,25 @@
+feature_vector_version: v1-post-failure
+window:
+  start_sec: -120
+  end_sec: 30
+aggregations:
+  - mean
+  - max
+  - std
+  - p95
+metrics:
+  - lock_wait_ratio
+  - txn_retry_rate
+  - deadlock_count
+  - raft_leader_changes
+  - raft_proposal_latency_p95_ms
+  - raft_apply_latency_p95_ms
+  - lsm_compaction_pending_mb
+  - lsm_write_stall_count
+  - lsm_flush_duration_p95_ms
+  - cpu_usage_pct
+  - io_wait_pct
+  - disk_latency_p95_ms
+  - network_rtt_p95_ms
+  - queue_wait_ms
+

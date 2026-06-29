@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environments / uv
+.venv/
+.uv_cache/
+
+# Caches
+.cache/
+.mplconfig/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# OS / IDE
+.DS_Store
+._*
+.idea/
+.vscode/
+
+# Env files / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Generated artifacts and experiment outputs (regenerate via the pipeline)
+artifacts/
+experiments/out/
+paper/
